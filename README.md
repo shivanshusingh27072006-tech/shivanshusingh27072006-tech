@@ -34,10 +34,13 @@ Python         ████████████░░░░░░░░░�
 
 <div align="center"><h3><code>shivanshusingh27072006-tech@github ~ $ ./projects.sh</code></h3></div>🚀 Featured Projects
 
-Project| Description| Technology
-🔹 Project 01| Add your best project description here| C
-🔹 Project 02| Add another project you have built| C / C++
-🔹 Project 03| Add a web or programming project| HTML / CSS / Python
+🔹### 🚀 Featured Projects
+
+| Project | Description | Technology |
+|---|---|---|
+| 🤖 [500+ AI, Machine Learning & Deep Learning Projects](https://github.com/shivanshusingh27072006-tech/500-AI-Machine-learning-Deep-learning) | A collection of 500+ AI projects covering Machine Learning, Deep Learning, Computer Vision and NLP, with source code. | AI • ML • DL • Computer Vision • NLP |
+| 🪟 [Githubbutte](https://github.com/shivanshusingh27072006-tech/Githubbutte) | A Windows-based project currently hosted on GitHub. | Windows |
+| 💻 [Project-1](https://github.com/shivanshusingh27072006-tech/Project-1) | A beginner-friendly project focused on learning and practicing C programming. | C |
 
 «💡 Replace the projects above with your real repositories and add a short, clear description of what each project does.»
 
